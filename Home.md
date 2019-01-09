@@ -1,1 +1,1 @@
-Welcome to the The-Game wiki!
+Welcome to the The-Game!
