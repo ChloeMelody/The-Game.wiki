@@ -1,6 +1,6 @@
 ### Project (The Game)
 
-Patrik W:
+Patrik Wennberg:
 Spelmekanik 
 Tänkte att spelet skulle vara betydligt mycket svårare och istället lite mer över chans
  efter som spelare kan drastiskt varierade när spel inte är lika nytt som på 2000 talet. För att ingen ska kunna känna sig outvecklad när spel försöker fylla din tid med något roligare. * liknande till anledningen varför “critical hits” finns i Team Fortress 2 i causal. 
