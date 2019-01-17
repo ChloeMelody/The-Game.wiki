@@ -14,7 +14,8 @@ Däremot om spelarna är på en liknande spel nivå så är det inte konstigt at
 
 
 Konststil
-Man skulle kunna skillna “split screenen” med moln som med en fördels känns mer naturlig men också är relaterat till deras destination att ta sig upp till himlen.
+Man skulle kunna skillna “split screenen” med moln som med en fördels känns mer naturlig då också det gör att relaterat till deras destination att ta sig upp till himlen.
+Finns också många andra spel som intuserar flera 
 
 
 
